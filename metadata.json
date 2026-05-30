@@ -1,0 +1,6 @@
+{
+  "name": "Sorry Bacha",
+  "description": "A beautiful, emotional and cute Hinglish apology website for Bacha, featuring romantic themes, floating hearts, and a sweet memory gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
